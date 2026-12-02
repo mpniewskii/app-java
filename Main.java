@@ -1,9 +1,10 @@
 public class Main {
-    public static void main(String[] args) {
-        System.out.println("Hallo und wilkommen!");
-        
-        for (int i = 1; i <= 9; i++) {
-            System.out.println("i = " + i);
-        }
+  public static void main(String[] args) {
+    String[] imiona = {"Piotr", "Anna", "Jan", "Leszsek"};
+
+    for (int i = 0; i < imiona.length; i++)
+    {
+    System.out.println(i + 1 + ". " + imiona[i]);
     }
+  }
 }
